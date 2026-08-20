@@ -1,0 +1,21 @@
+Metric,Value
+Total Tweets Analyzed,"5,000"
+Zoom Tweets,"3,326 (66.5%)"
+Skype Tweets,"1,674 (33.5%)"
+Zoom Positive Sentiment %,67.9%
+Zoom Negative Sentiment %,11.5%
+Zoom Neutral Sentiment %,20.6%
+Skype Positive Sentiment %,17.3%
+Skype Negative Sentiment %,30.1%
+Skype Neutral Sentiment %,52.6%
+Sentiment Gap (Zoom - Skype) %,50.6%
+Zoom Avg Compound Score,+0.3428
+Skype Avg Compound Score,-0.0493
+Zoom Avg Retweets,249.4
+Skype Avg Retweets,253.5
+Zoom Avg Favorites,502.0
+Skype Avg Favorites,501.5
+Best ML Model,Logistic Regression
+Best Model F1-Score,1.0000
+Best Model Accuracy,1.0000
+Dataset Time Period,March - December 2020
